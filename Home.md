@@ -2,7 +2,7 @@
 
 ### Here you can find all sorts of information on the mod by x4mok, Depths of Ruin!
 
-## Items
+## [Items](https://github.com/x4mok/Depths-of-Ruin/wiki/Items)
  - Dragon's scale
  - Dragon's blood
  - True Dragon's scale

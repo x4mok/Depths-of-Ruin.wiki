@@ -1,18 +1,18 @@
 # Depths of Ruin Tools
 
 ## Dragon Tools
-* ### Dragon Sword
+* ### Dragon's Sword
  - Can be made similar to netherite gear in a smithing table with a [True Dragon's Scale](https://github.com/x4mok/Depths-of-Ruin/wiki/Items#-true-dragons-scale) 
  - This item has a **COMMON** rarity
-* ### Dragon Axe
+* ### Dragon's Axe
  - Can be made similar to netherite gear in a smithing table with a [True Dragon's Scale](https://github.com/x4mok/Depths-of-Ruin/wiki/Items#-true-dragons-scale) 
  - This item has a **COMMON** rarity
-* ### Dragon Pickaxe
+* ### Dragon's Pickaxe
  - Can be made similar to netherite gear in a smithing table with a [True Dragon's Scale](https://github.com/x4mok/Depths-of-Ruin/wiki/Items#-true-dragons-scale) 
  - This item has a **COMMON** rarity
-* ### Dragon Shovel
+* ### Dragon's Shovel
  - Can be made similar to netherite gear in a smithing table with a [True Dragon's Scale](https://github.com/x4mok/Depths-of-Ruin/wiki/Items#-true-dragons-scale) 
  - This item has a **COMMON** rarity
-* ### Dragon Hoe
+* ### Dragon's Hoe
  - Can be made similar to netherite gear in a smithing table with a [True Dragon's Scale](https://github.com/x4mok/Depths-of-Ruin/wiki/Items#-true-dragons-scale) 
  - This item has a **COMMON** rarity
